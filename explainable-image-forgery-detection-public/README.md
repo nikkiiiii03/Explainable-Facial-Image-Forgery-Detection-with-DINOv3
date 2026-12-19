@@ -4,7 +4,7 @@
 
 ## English
 
-Project 08 is a team research project on detecting manipulated facial images and identifying regions that may have been altered. It studies how image-level predictions and spatial evidence behave when forgery methods differ from those seen in training.
+This project is a team research project on detecting manipulated facial images and identifying regions that may have been altered. It studies how image-level predictions and spatial evidence behave when forgery methods differ from those seen in training.
 
 ### Method
 
@@ -31,7 +31,7 @@ This portfolio draft documents the team project's approach. The complete impleme
 
 ## 简体中文
 
-Project 08 是一项团队研究，目标是检测经篡改的人脸图像，并定位可能被修改的区域。研究比较了图像级预测与空间证据在训练阶段未见的伪造方法上的表现。
+這是一项团队研究，目标是检测经篡改的人脸图像，并定位可能被修改的区域。研究比较了图像级预测与空间证据在训练阶段未见的伪造方法上的表现。
 
 ### 研究方法
 
@@ -58,7 +58,7 @@ React/Vite 前端与 FastAPI 后端实现图像上传、真伪判定、模型分
 
 ## 繁體中文
 
-Project 08 是一項團隊研究，目標是偵測經竄改的人臉影像，並定位可能被修改的區域。研究比較了影像層級預測與空間證據在訓練階段未見的偽造方法上的表現。
+這個項目是一項團隊研究，目標是偵測經竄改的人臉影像，並定位可能被修改的區域。研究比較了影像層級預測與空間證據在訓練階段未見的偽造方法上的表現。
 
 ### 研究方法
 
