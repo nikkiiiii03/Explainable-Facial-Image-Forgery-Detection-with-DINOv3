@@ -1,4 +1,4 @@
-# Explainable Facial Image Forgery Detection with DINOv3
+# 基于 DINOv3 的可解释人脸图像伪造检测
 
 [English](#english) · [简体中文](#简体中文) · [繁體中文](#繁體中文)
 
